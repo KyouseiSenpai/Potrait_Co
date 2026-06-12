@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<!--
+  Copy this site: keep index.html, styles.css, and script.js in the same folder.
+  Replace placeholder email (hello@portraitco.example) in this file and in script.js.
+  Fonts and demo images load from the network; use local files if you need offline use.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <meta name="supported-color-schemes" content="dark" />
+    <meta name="description" content="Potrait Co — editorial and portrait photography for people and brands." />
+    <title>Potrait Co.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="image/Logo/LogoOnlyWhite.png">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">
+            <!-- Add your logo: set src below, e.g. src="logo.png" or src="images/logo.svg" -->
+            <img class="logo-img" src="image/Logo/LogoOnlyWhite.png" alt="" width="32" height="32" />
+          </span>
+          <span class="logo-text">Potrait Co.</span>
+        </a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact" class="nav-cta">Book</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=2000&q=80"
+            alt="Editorial portrait in soft light"
+            width="2000"
+            height="1333"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="hero-content hero-content--animate">
+          <p class="hero-eyebrow">Portrait &amp; editorial</p>
+          <h1 id="hero-heading">Light, mood, and the people in between.</h1>
+          <p class="hero-lede">
+            Potrait Co. crafts images for weddings, brands, and anyone who wants photographs that feel honest — never stiff.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">View portfolio</a>
+            <a class="btn btn-ghost" href="#contact">Start a project</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-work" id="work" aria-labelledby="work-heading">
+        <div class="section-inner">
+          <header class="section-header reveal">
+            <h2 id="work-heading">Selected work</h2>
+            <p class="section-intro">Filter by type below — tap or click any image to view it larger.</p>
+          </header>
+
+          <div class="gallery-filters reveal" role="tablist" aria-label="Filter portfolio by type">
+            <button type="button" class="gallery-filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="gallery-filter" data-filter="weddings" role="tab" aria-selected="false">Alivia Auburn</button>
+            <button type="button" class="gallery-filter" data-filter="portraits" role="tab" aria-selected="false">Portraits</button>
+            <button type="button" class="gallery-filter" data-filter="editorial" role="tab" aria-selected="false">Editorial</button>
+          </div>
+
+          <div class="gallery-stack">
+            <article class="gallery-group reveal" id="gallery-weddings">
+              <header class="gallery-group-header">
+                <span class="gallery-group-index" aria-hidden="true">01</span>
+                <div class="gallery-group-intro">
+                  <h3 class="gallery-category">Alivia Auburn</h3>
+                  <p class="gallery-category-desc">person serum serum</p>
+                </div>
+                <span class="gallery-group-count" data-gallery-count></span>
+              </header>
+              <ul class="gallery">
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6222.jpg" data-caption="Wedding — ceremony">
+                      <img src="image/PTC_6222.jpg" alt="Wedding couple walking outdoors" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Ceremony</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6273.jpg" data-caption="Wedding — rings and flowers">
+                      <img src="image/PTC_6273.jpg" alt="Wedding rings and flowers" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Rings &amp; flowers</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6284.jpg" data-caption="Wedding — celebration">
+                      <img src="image/PTC_6284.jpg" alt="Wedding guests celebrating" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Celebration</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6285.jpg" data-caption="Wedding — first dance">
+                      <img src="image/PTC_6285.jpg" alt="Couple sharing their first dance" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">First dance</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6337.jpg" data-caption="Wedding — reception">
+                      <img src="image/PTC_6337.jpg" alt="Wedding reception table setting" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Reception</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="image/PTC_6413.jpg" data-caption="Wedding — bridal portrait">
+                      <img src="image/PTC_6413.jpg" alt="Bride portrait on wedding day" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Bridal portrait</figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </article>
+
+            <article class="gallery-group reveal" id="gallery-portraits">
+              <header class="gallery-group-header">
+                <span class="gallery-group-index" aria-hidden="true">02</span>
+                <div class="gallery-group-intro">
+                  <h3 class="gallery-category">Portrait photography</h3>
+                  <p class="gallery-category-desc">Individuals and couples — natural light and studio.</p>
+                </div>
+                <span class="gallery-group-count" data-gallery-count></span>
+              </header>
+              <ul class="gallery">
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://scontent.fmnl17-5.fna.fbcdn.net/v/t39.30808-6/637908059_122289870266243161_2546195566185562153_n.jpg?stp=dst-jpg_tt6&cstp=mx1367x2048&ctp=s1367x2048&_nc_cat=102&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeE-DSndSig4svDdAbp2LO3g83hy70D-ydPzeHLvQP7J07SWgMRfAVRx8C8O4AqGHbGRfjyUp-VfAT8wDaHtv90R&_nc_ohc=Vtun2YHUU6QQ7kNvwEzfSPE&_nc_oc=AdpHrh8sEH1SQtxwUUQecqYri9qocs304Sdc31AAt8J4suH_AKrwUtJMnsk7xE3TzT4&_nc_zt=23&_nc_ht=scontent.fmnl17-5.fna&_nc_gid=VKptx0LDbK2l-rlRx7L6FA&_nc_ss=7b2a8&oh=00_Af_ilkjd_80CNYPa2ZT5t_nsd2MsEVBIIo58Qmoekj4btA&oe=6A319A15" data-caption="Portrait — soft daylight">
+                      <img src="https://scontent.fmnl17-5.fna.fbcdn.net/v/t39.30808-6/637908059_122289870266243161_2546195566185562153_n.jpg?stp=dst-jpg_tt6&cstp=mx1367x2048&ctp=s1367x2048&_nc_cat=102&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeE-DSndSig4svDdAbp2LO3g83hy70D-ydPzeHLvQP7J07SWgMRfAVRx8C8O4AqGHbGRfjyUp-VfAT8wDaHtv90R&_nc_ohc=Vtun2YHUU6QQ7kNvwEzfSPE&_nc_oc=AdpHrh8sEH1SQtxwUUQecqYri9qocs304Sdc31AAt8J4suH_AKrwUtJMnsk7xE3TzT4&_nc_zt=23&_nc_ht=scontent.fmnl17-5.fna&_nc_gid=VKptx0LDbK2l-rlRx7L6FA&_nc_ss=7b2a8&oh=00_Af_ilkjd_80CNYPa2ZT5t_nsd2MsEVBIIo58Qmoekj4btA&oe=6A319A15" alt="Portrait of a woman in soft daylight" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Soft daylight</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1600&q=80" data-caption="Portrait — professional headshot">
+                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="Professional headshot of a man" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Professional headshot</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1600&q=80" data-caption="Portrait — urban">
+                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="Portrait of a smiling woman" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Urban portrait</figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </article>
+
+            <article class="gallery-group reveal" id="gallery-editorial">
+              <header class="gallery-group-header">
+                <span class="gallery-group-index" aria-hidden="true">03</span>
+                <div class="gallery-group-intro">
+                  <h3 class="gallery-category">Brand &amp; editorial</h3>
+                  <p class="gallery-category-desc">Campaigns, lookbooks, and magazine-style sets.</p>
+                </div>
+                <span class="gallery-group-count" data-gallery-count></span>
+              </header>
+              <ul class="gallery">
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=1600&q=80" data-caption="Editorial — studio portrait">
+                      <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=900&q=80" alt="Editorial portrait of a woman" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Studio portrait</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1600&q=80" data-caption="Editorial — beauty close-up">
+                      <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=900&q=80" alt="Beauty editorial close-up portrait" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Beauty close-up</figcaption>
+                  </figure>
+                </li>
+                <li class="gallery-item">
+                  <figure class="gallery-card">
+                    <button type="button" class="gallery-trigger" data-full="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1600&q=80" data-caption="Editorial — fashion set">
+                      <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80" alt="Fashion editorial photograph" loading="lazy" width="900" height="1125" />
+                    </button>
+                    <figcaption class="gallery-item-caption">Fashion set</figcaption>
+                  </figure>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-about" id="about" aria-labelledby="about-heading">
+        <div class="section-inner about-grid reveal">
+          <div class="about-copy">
+            <h2 id="about-heading">About</h2>
+            <p class="lead">
+              I'm drawn to honest expressions, imperfect light, and the small moments that tell a bigger story. Potrait Co.
+              is built around patience on set and care in post — so your photos feel like you, not a template.
+            </p>
+            <p>
+              Based wherever your project takes us. Available for travel across the region and destination work by request.
+            </p>
+          </div>
+          <figure class="about-photo">
+            <div class="about-photo-frame">
+              <img
+                src="https://images.unsplash.com/photo-1554048617-b78f62403bc5?auto=format&fit=crop&w=800&q=80"
+                alt="Photographer holding a camera"
+                loading="lazy"
+                width="800"
+                height="1000"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section section-services" id="services" aria-labelledby="services-heading">
+        <div class="section-inner">
+          <header class="section-header reveal">
+            <h2 id="services-heading">Services</h2>
+            <p class="section-intro">Tell me what you're celebrating or building — we'll shape the shoot around it.</p>
+          </header>
+          <ul class="services-list reveal">
+            <li class="service-card">
+              <h3>Weddings</h3>
+              <p>Full-day coverage, intimate elopements, and rehearsal dinners — storytelling-first, low drama.</p>
+            </li>
+            <li class="service-card">
+              <h3>Portraits</h3>
+              <p>Individuals, couples, families, and creatives who need images that match their voice.</p>
+            </li>
+            <li class="service-card">
+              <h3>Brand &amp; editorial</h3>
+              <p>Lookbooks, founder portraits, and campaigns — cohesive sets for web, print, and social.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+        <div class="section-inner contact-layout reveal">
+          <div class="contact-copy">
+            <h2 id="contact-heading">Let's make something</h2>
+            <p>Share your date, location, and what you're imagining. I reply within two business days.</p>
+            <p class="contact-direct">
+              Prefer email?
+              <a class="copy-target" href="mailto:hello@portraitco.example" title="Triple-click or tap to select the address">hello@portraitco.example</a>
+            </p>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="you@example.com" required />
+            </label>
+            <label class="field field-full">
+              <span>Message</span>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </label>
+            <p class="form-note">
+              Opens your email app with a draft. Replace <code class="copy-target" title="Easy to select for copying">hello@portraitco.example</code> in this page and the <code class="copy-target">CONTACT_EMAIL</code> line in <code class="copy-target">script.js</code> with your real address.
+            </p>
+            <button type="submit" class="btn btn-primary">Send inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner reveal">
+        <div class="footer-row">
+          <p class="footer-brand">Potrait Co.</p>
+          <nav class="footer-links" aria-label="Social links">
+            <ul class="footer-social">
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Facebook</a></li>
+            </ul>
+          </nav>
+        </div>
+        <p class="footer-meta">&copy; <span id="year"></span> Potrait Co. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+      <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightbox-img" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </div>
+
+    <script src="Function.js" defer></script>
+  </body>
+</html>
